@@ -30,7 +30,7 @@ useEffect(() => {
             document.getElementById("experience") ?.scrollIntoView({behavior: "smooth",})}> Experience</button>
             <button className = "transition-colors duration-300 text-white/70 hover:text-purple-300" onClick={() => 
             document.getElementById("contact") ?.scrollIntoView({behavior: "smooth",})}> Contact</button>
-            <a href = "/Flat2VR Studios Resume.pdf" target = "_blank" rel = "noopener noreferrer" className ="transition-colors duration-300 text-white/70
+            <a href = "/Cunningham_Jacob_Resume.pdf" target = "_blank" rel = "noopener noreferrer" className ="transition-colors duration-300 text-white/70
             hover:text-purple-300"> Resume ↗</a>
         </nav>
     );
