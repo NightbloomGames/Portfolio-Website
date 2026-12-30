@@ -19,7 +19,7 @@ export default function SoulrendShowcase() {
           <div className = "mt-10 grid grid-cols-3 gap-6">
               <div>
               <p className = "text-sm uppercase tracking-widget text-white/40"> Status</p>
-              <p className = "mt-2 text-white/80"> ● In Development</p>
+              <p className = "mt-2 text-white/80"> ● Development discontinued</p>
               </div>
 
               <div>

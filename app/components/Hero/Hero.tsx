@@ -13,7 +13,7 @@ export default function Hero() {
               <span className = "absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
               <span className = "relative inline-flex h-3 w-3 rounded-full bg-emerald-400"></span>
             </span>
-            <p className = "text-sm uppercase tracking-[0.3em] text-emerald-300"> Currently Developing Soulrend</p>
+            <p className = "text-sm uppercase tracking-[0.3em] text-emerald-300"> Currently Developing: The Only One Left</p>
             </div>
           <p className = "mt-8 max-w-xl text-lg leading-8 text-white/60"> I create interactive experiences through gameplay programming, combat systems, 
           and thoughtful design. My work focuses on building mechanics that feel responsive, rewarding, and memorable.</p>
